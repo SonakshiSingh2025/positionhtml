@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+
+        <style>
+            body{
+                margin:0px;
+                font-family:Ariel,sans-serif;
+                background:#f7f7f7;
+            }
+
+            header{
+                background:#a871de;
+                color:white;
+                text-align:center;
+                padding:15px;
+                position:sticky;
+                top:0;
+                z-index:100;
+            }
+
+            nav{
+                background:#82aff4;
+                color:white;
+                padding:10px;
+                text-align:center;
+            }
+
+            nav a{
+                color:white;
+                text-decoration:none;
+                margin: 0 15px;
+                font-weight:bold;
+
+            }
+
+            nav a:hover{
+                text-decoration:underline;
+                background-color:lavender;
+                color:black;
+            }
+
+            .content{
+                padding:10px;
+                text-align:center;
+            }
+
+            main{
+                background:white;
+                display:inline-block;
+                width:68%;
+                padding:20px;
+                vertical-align:top;
+                box-shadow:0 0 5px rgba(0,0,0,0.2)
+            }
+
+            aside{
+                background:#e8e8e8;
+                display:inline-block;
+                width:25%;
+                padding:20px;
+margin-left: 10px;
+
+vertical-align: top;
+
+}
+
+footer {
+
+background: #333;
+
+color: white;
+
+text-align: center;
+
+padding: 10px;
+
+margin-top: 20px;
+
+}
+
+.position-examples{
+    background:#fdfdfd;
+    padding:20px;
+    margin-top:20px;
+    border:2px dashed #aaa;
+position:relative;
+}
+
+.static-box{
+    background:#d3eafd;
+    padding:10px;
+    position:static;
+}
+.relative-box{
+    background:#ffd8d8;
+    padding:10px;
+    position:relative;
+    top:15px;
+    left:20px;
+}
+
+.absolute-box{
+    background:#fff5cc;
+    padding:10px;
+    position:absolute;
+    top:50px;
+    right:20px;
+    width:150px;
+    border:1px solid #ccc;
+}
+.fixed-box{
+    background:#c5a1e5;
+    padding:10px;
+    position:fixed;
+    bottom:10px;
+    right:10px;
+    border-radius:8px;
+box-shadow:0 0 6px rgba(0,0,0,0.3);
+}
+
+.sticky-note{
+     background:#f9d7a0;
+    padding:10px;
+ position:sticky;
+    top:10px;
+    margin:10px 0;
+    border:1px solid #e18948;
+    
+}
+            
+        </style>
+    </head>
+
+    <body>
+        <header>
+        
+            <h1>CSS Positioning Examples</h1>
+        
+        </header>
+        
+        <nav>
+        
+            <a href="#">Home</a>
+        
+            <a href="#">Examples</a>
+        
+            <a href="#">Contact</a>
+        
+        </nav>
+        
+        <div class="content">
+        
+            <main>
+        
+                <div class="position-examples">
+        
+                    <h3>Positioning Demonstration:</h3>
+        
+                    <div class="static-box">Static (default) — positioned normally in flow.</div>
+        
+                    <div class="relative-box">Relative — moved 15px down, 20px right from its original place.</div>
+        
+                    <div class="absolute-box">Absolute — positioned 50px from top and 20px from right of parent.</div>
+        
+                    <div class="sticky-note">Sticky — scroll to see me stick!</div>
+        
+                </div>
+        
+            </main>
+        
+            <aside>
+        
+                <h3>Sidebar</h3>
+        
+                <p>This sidebar uses <strong>display: inline-block</strong>.</p>
+        
+                <p>You can add widgets or links here.</p>
+        
+            </aside>
+        
+        </div>
+        
+        <footer>
+        
+            <p>&copy; 2025 My Website | All Rights Reserved</p>
+        
+        </footer>
+        
+        <!-- Fixed positioned element -->
+        
+        <div class="fixed-box">
+        
+            Fixed Box — Always visible (bottom-right)
+        
+        </div>
+    </body>
+</html>
